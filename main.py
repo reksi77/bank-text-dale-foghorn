@@ -12,8 +12,10 @@ import os
 LINE = (
     "2:06 a.m. $147 to a man named Dale for a used foghorn. "
     "Balance: $22.08. I'll list it on the statement as "
-    "'office supplies.' You're welcome."
+    "'office supplies.' We never speak of Dale again."
 )
+
+assert 1 <= len(LINE) <= 179, "gate: entry must be 1-179 characters"
 
 
 def main() -> None:
